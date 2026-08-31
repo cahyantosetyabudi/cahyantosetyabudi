@@ -2,9 +2,7 @@
 
 # Cahyanto Setya Budi
 
-**Senior iOS Engineer & DevOps Engineer**
-
-`Swift` · `CI/CD` · `Kubernetes`
+**Senior iOS Engineer & DevOps Engineer · Swift · Kubernetes · CI/CD**
 
 [🌐 cahyantosetyabudi.github.io](https://cahyantosetyabudi.github.io) · [LinkedIn](https://www.linkedin.com/in/cahyantosetyabudi/) · [Upwork](https://www.upwork.com/freelancers/cahyantosetyab)
 
@@ -14,21 +12,22 @@
 
 ### 👋 About
 
-I'm an engineer at the seam of mobile and infrastructure — 6+ years building production iOS apps across booking, edutech, messaging, and lifestyle platforms, now expanding into SRE and platform engineering at Hungry Hub.
-
-- 📱 Native iOS (Swift, UIKit, SwiftUI, MVVM, RxSwift)
-- ⚙️ DevOps (Kubernetes, Docker, Terraform, AWS, Prometheus/Grafana)
-- 🔁 CI/CD pipelines (GitHub Actions, Fastlane, Xcode Cloud)
+Engineer at the seam of mobile and infrastructure. 6+ years building production iOS apps across booking, edutech, messaging, and lifestyle platforms. Currently expanding into SRE and platform engineering at Hungry Hub.
 
 Open to new opportunities.
 
 ---
 
-### 🚀 Featured work
+### 🚀 Pinned work
 
-- **[Hungry Hub iOS App](https://github.com/cahyantosetyabudi)** — MVVM + RxSwift + hybrid WebView integration
-- **[Kubernetes Observability Stack](https://github.com/cahyantosetyabudi)** — Prometheus + Grafana + Thanos with remote write
-- **[iOS CI/CD Pipeline](https://github.com/cahyantosetyabudi)** — GitHub Actions + Fastlane with automated unit testing
+| | | |
+|---|---|---|
+| [passenger-go-exporter](https://github.com/cahyantosetyabudi/passenger-go-exporter) | Prometheus exporter for Passenger (Go) | SRE / observability |
+| [mvvmc-demo](https://github.com/cahyantosetyabudi/mvvmc-demo) | MVVM-C architecture in Swift | iOS architecture |
+| [repositorypatternswift](https://github.com/cahyantosetyabudi/repositorypatternswift) | Repository pattern in Swift | iOS data layer |
+| [ios-decoupled-networking-app](https://github.com/cahyantosetyabudi/ios-decoupled-networking-app) | Protocol-based iOS networking | iOS testing |
+| [nextjs-dashboard](https://github.com/cahyantosetyabudi/nextjs-dashboard) | TypeScript dashboard on Vercel | full-stack |
+| [cahyantosetyabudi.github.io](https://github.com/cahyantosetyabudi/cahyantosetyabudi.github.io) | This site — vanilla JS + JSON | meta |
 
 ---
 
@@ -45,6 +44,8 @@ Open to new opportunities.
   <img src="https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white" alt="Grafana"/>
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?logo=github-actions&logoColor=white" alt="GitHub Actions"/>
   <img src="https://img.shields.io/badge/Fastlane-00D9A6?logo=fastlane&logoColor=white" alt="Fastlane"/>
+  <img src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white" alt="Go"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript"/>
 </p>
 
 ---
@@ -60,6 +61,6 @@ Open to new opportunities.
 
 <div align="center">
 
-**[→ Visit my full portfolio at cahyantosetyabudi.github.io](https://cahyantosetyabudi.github.io)**
+**[→ Full portfolio: cahyantosetyabudi.github.io](https://cahyantosetyabudi.github.io)**
 
 </div>

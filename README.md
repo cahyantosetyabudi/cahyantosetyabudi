@@ -12,9 +12,9 @@
 
 ### 👋 About
 
-Engineer at the seam of mobile and infrastructure. 6+ years building production iOS apps across booking, edutech, messaging, and lifestyle platforms. Currently expanding into SRE and platform engineering at Hungry Hub.
+Engineer at the seam of mobile and infrastructure. 6+ years building production iOS apps across booking, edutech, messaging, and lifestyle platforms — most recently SRE / platform engineering at Hungry Hub (Bangkok).
 
-Open to new opportunities.
+Open to remote iOS and DevOps/SRE roles.
 
 ---
 
@@ -22,11 +22,11 @@ Open to new opportunities.
 
 | | | |
 |---|---|---|
-| [passenger-go-exporter](https://github.com/cahyantosetyabudi/passenger-go-exporter) | Prometheus exporter for Passenger (Go) | SRE / observability |
-| [mvvmc-demo](https://github.com/cahyantosetyabudi/mvvmc-demo) | MVVM-C architecture in Swift | iOS architecture |
 | [repositorypatternswift](https://github.com/cahyantosetyabudi/repositorypatternswift) | Repository pattern in Swift | iOS data layer |
-| [ios-decoupled-networking-app](https://github.com/cahyantosetyabudi/ios-decoupled-networking-app) | Protocol-based iOS networking | iOS testing |
-| [nextjs-dashboard](https://github.com/cahyantosetyabudi/nextjs-dashboard) | TypeScript dashboard on Vercel | full-stack |
+| [pariwisatayogyakarta](https://github.com/cahyantosetyabudi/pariwisatayogyakarta) | Yogyakarta tourism app — MVVM, Firebase, Google Maps | iOS portfolio |
+| [gitfeed](https://github.com/cahyantosetyabudi/gitfeed) | GitHub activity feed app with RxSwift | iOS reactive |
+| [wundercast](https://github.com/cahyantosetyabudi/wundercast) | Weather app with RxSwift | iOS reactive |
+| [NewsAppWithMVVM](https://github.com/cahyantosetyabudi/NewsAppWithMVVM) | News reader — MVVM with unit & UI tests | iOS testing |
 | [cahyantosetyabudi.github.io](https://github.com/cahyantosetyabudi/cahyantosetyabudi.github.io) | This site — vanilla JS + JSON | meta |
 
 ---
